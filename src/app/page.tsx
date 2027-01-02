@@ -1,4 +1,4 @@
-// Data last updated: Jan 1, 2027
+// Data last updated: Jan 2, 2027
 import { SupplyChart } from "@/components/SupplyChart";
 import { SupplyTicker } from "@/components/SupplyTicker";
 import { NetFlows } from "@/components/NetFlows";
